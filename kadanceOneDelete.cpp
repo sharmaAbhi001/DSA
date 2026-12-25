@@ -21,7 +21,7 @@ public:
             mini = min(mini,arr[j]);
 
             if(j>i){
-                ans = max(ans , sum - mini);
+                 ans = max({ans, sum - mini, sum});
             }
 
         }
